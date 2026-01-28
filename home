@@ -1,0 +1,10 @@
+# Clone the repo
+git clone https://github.com/mvanhorn/last30days-skill.git ~/.claude/skills/last30days
+
+# Add your API keys
+mkdir -p ~/.config/last30days
+cat > ~/.config/last30days/.env << 'EOF'
+OPENAI_API_KEY=sk-...
+XAI_API_KEY=xai-...
+EOF
+chmod 600 ~/.config/last30days/.env
